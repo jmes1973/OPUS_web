@@ -1,0 +1,2 @@
+New-Item -Path src/pages/index.js -ItemType File -Force
+Set-Content -Path src/pages/index.js -Value "export { HomePage } from './HomePage';\nexport { LoginPage } from './LoginPage';\nexport { CoursesPage } from './CoursesPage';"
